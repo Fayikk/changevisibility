@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+           HSD Fırat Üniversitesi
         </a>
       </header>
     </div>
